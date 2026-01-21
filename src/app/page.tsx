@@ -10,7 +10,8 @@ export default function HomePage() {
   return (
     <div className="page">
       <Header />
-      <main>
+
+      <main id="main" aria-label="Conținut principal">
         <Hero />
         <About />
         <Team />
@@ -18,6 +19,7 @@ export default function HomePage() {
         <Contact />
         <Support />
       </main>
+
       <footer className="footer">
         <div className="container footerInner">
           <p>© {new Date().getFullYear()} Asociația BIMA. Toate drepturile rezervate.</p>

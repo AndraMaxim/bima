@@ -2,28 +2,34 @@ import React from 'react';
 
 const Hero: React.FC = () => {
   return (
-    <section className="hero" id="acasa">
+    <section className="hero" id="acasa" aria-labelledby="hero-title">
+      {/* Single H1 for the page */}
+      <h1 id="hero-title" className="srOnly">
+        Asociația BIMA
+      </h1>
+
       {/* Hero Image Side */}
-      <div className="heroMedia">
+      <div className="heroMedia" aria-hidden="true">
         <img
           src="/images/hero.jpg"
-          alt="BIMA Team"
+          alt=""
           className="heroImage"
         />
       </div>
 
       {/* Hero Text Side */}
       <div className="heroText">
-        <div className="heroTitles">
-          <h1 className="heroTitle serif">Bunătate</h1>
-          <h1 className="heroTitle serif">Incluziune</h1>
-          <h1 className="heroTitle serif">Mobilitate</h1>
-          <h1 className="heroTitle serif">Accesibilitate</h1>
+        {/* Big words are decorative, so don’t expose them as headings */}
+        <div className="heroTitles" aria-hidden="true">
+          <p className="heroTitle serif">Bunătate</p>
+          <p className="heroTitle serif">Incluziune</p>
+          <p className="heroTitle serif">Mobilitate</p>
+          <p className="heroTitle serif">Accesibilitate</p>
         </div>
 
         <p className="heroLead">
-          <strong>BIMA înseamnă Bunătate, Incluziune, Mobilitate și Accesibilitate</strong> —
-          fundamentul tuturor programelor și acțiunilor noastre dedicate persoanelor cu dizabilități.
+          <strong>BIMA înseamnă Bunătate, Incluziune, Mobilitate și Accesibilitate</strong> — fundamentul
+          tuturor programelor și acțiunilor noastre dedicate persoanelor cu dizabilități.
         </p>
       </div>
     </section>

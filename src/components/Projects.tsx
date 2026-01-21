@@ -20,25 +20,46 @@ const Projects: React.FC = () => {
   ];
 
   return (
-    <section id="proiecte" className="projects">
+    <section
+      id="proiecte"
+      className="projects"
+      aria-labelledby="projects-title"
+    >
       <div className="container">
-        <h2 className="projectsTitle serif">Proiecte și activități</h2>
+        <h2 id="projects-title" className="projectsTitle serif">
+          Proiecte și activități
+        </h2>
 
         <div className="projectsGrid">
-          {projects.map((proj, idx) => (
-            <article key={idx} className="projectCard">
-              <div className="projectMedia">
-                <img
-                  src={proj.img}
-                  alt={proj.title}
-                  className="projectImage"
-                />
-              </div>
+          {projects.map((proj, idx) => {
+            const titleId = `project-title-${idx}`;
+            const descId = `project-desc-${idx}`;
 
-              <h3 className="projectTitle">{proj.title}</h3>
-              <p className="projectDesc">{proj.desc}</p>
-            </article>
-          ))}
+            return (
+              <article
+                key={idx}
+                className="projectCard"
+                aria-labelledby={titleId}
+                aria-describedby={descId}
+              >
+                <div className="projectMedia">
+                  <img
+                    src={proj.img}
+                    alt={proj.title}
+                    className="projectImage"
+                    loading="lazy"
+                  />
+                </div>
+
+                <h3 id={titleId} className="projectTitle">
+                  {proj.title}
+                </h3>
+                <p id={descId} className="projectDesc">
+                  {proj.desc}
+                </p>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>
