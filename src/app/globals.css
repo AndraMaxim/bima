@@ -314,6 +314,7 @@ body{
   display: grid;
   grid-template-columns: 1fr;
   gap: 32px;
+  padding: 0;
 }
 
 @media (min-width: 768px){
@@ -350,6 +351,19 @@ body{
   line-height: 1.7;
   font-weight: 300;
   color: #4b5563;
+}
+
+.projectItem{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.projectMeta{
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: rgba(47, 42, 37, 0.7);
+  letter-spacing: 0.02em;
 }
 
 
