@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 const Hero: React.FC = () => {
   return (
@@ -10,11 +10,7 @@ const Hero: React.FC = () => {
 
       {/* Hero Image Side */}
       <div className="heroMedia" aria-hidden="true">
-        <img
-          src="/images/hero.jpg"
-          alt=""
-          className="heroImage"
-        />
+        <img src="/images/hero.jpg" alt="" className="heroImage" />
       </div>
 
       {/* Hero Text Side */}
@@ -28,8 +24,11 @@ const Hero: React.FC = () => {
         </div>
 
         <p className="heroLead">
-          <strong>BIMA înseamnă Bunătate, Incluziune, Mobilitate și Accesibilitate</strong> — fundamentul
-          tuturor programelor și acțiunilor noastre dedicate persoanelor cu dizabilități.
+          <strong>
+            BIMA înseamnă Bunătate, Incluziune, Mobilitate și Accesibilitate
+          </strong>{" "}
+          — fundamentul tuturor programelor și acțiunilor noastre dedicate
+          persoanelor cu dizabilități.
         </p>
       </div>
     </section>

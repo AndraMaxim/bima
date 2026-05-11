@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 const Support: React.FC = () => {
   return (
@@ -9,7 +9,8 @@ const Support: React.FC = () => {
         </h2>
 
         <p className="supportLead" id="support-desc">
-          Modalități: redirecționare 3.5%, sponsorizări 20%, voluntariat, donații.
+          Modalități: redirecționare 3.5%, sponsorizări 20%, voluntariat,
+          donații.
         </p>
 
         <div className="supportGrid" aria-describedby="support-desc">

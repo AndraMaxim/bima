@@ -1,11 +1,13 @@
-import React from 'react';
+import React from "react";
 
 const Contact: React.FC = () => {
   return (
     <section id="contact" className="contact" aria-labelledby="contact-title">
       <div className="container contactInner">
         <div className="contactHeader">
-          <h2 id="contact-title" className="contactTitle serif">Contact</h2>
+          <h2 id="contact-title" className="contactTitle serif">
+            Contact
+          </h2>
           <p className="contactLead">
             Ne poți scrie sau ne poți găsi pe rețelele sociale:
           </p>
@@ -52,10 +54,10 @@ const Contact: React.FC = () => {
           <li className="contactItem">
             <a
               className="contactRow"
-              href="https://www.facebook.com/projectbima/"
+              href="https://www.facebook.com/asociatiaBIMA"
               target="_blank"
               rel="noreferrer"
-              aria-label="Facebook: BIMA Project (se deschide într-o filă nouă)"
+              aria-label="Facebook: asociatiabima (se deschide într-o filă nouă)"
             >
               <span className="contactIcon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" className="iconSvg">
@@ -67,7 +69,7 @@ const Contact: React.FC = () => {
               </span>
               <span className="contactText" aria-hidden="true">
                 <span className="contactLabel">Facebook</span>
-                <span className="contactValue">BIMA Project</span>
+                <span className="contactValue">asociatiaBIMA</span>
               </span>
               <span className="srOnly">(se deschide într-o filă nouă)</span>
             </a>
@@ -77,10 +79,10 @@ const Contact: React.FC = () => {
           <li className="contactItem">
             <a
               className="contactRow"
-              href="https://www.instagram.com/b.i.m.a.project/"
+              href="https://www.instagram.com/asociatiabima/"
               target="_blank"
               rel="noreferrer"
-              aria-label="Instagram: b.i.m.a.project (se deschide într-o filă nouă)"
+              aria-label="Instagram: asociatiabima (se deschide într-o filă nouă)"
             >
               <span className="contactIcon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" className="iconSvg">
@@ -92,7 +94,32 @@ const Contact: React.FC = () => {
               </span>
               <span className="contactText" aria-hidden="true">
                 <span className="contactLabel">Instagram</span>
-                <span className="contactValue">b.i.m.a.project</span>
+                <span className="contactValue">asociatiabima</span>
+              </span>
+              <span className="srOnly">(se deschide într-o filă nouă)</span>
+            </a>
+          </li>
+
+          {/* YouTube */}
+          <li className="contactItem">
+            <a
+              className="contactRow"
+              href="https://www.youtube.com/@AsociatiaBima"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="YouTube: @AsociatiaBima (se deschide într-o filă nouă)"
+            >
+              <span className="contactIcon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" className="iconSvg">
+                  <path
+                    fill="currentColor"
+                    d="M21.58 7.19a2.73 2.73 0 0 0-1.92-1.93C17.96 4.8 12 4.8 12 4.8s-5.96 0-7.66.46A2.73 2.73 0 0 0 2.42 7.2C1.96 8.9 1.96 12 1.96 12s0 3.1.46 4.81a2.73 2.73 0 0 0 1.92 1.92c1.7.46 7.66.46 7.66.46s5.96 0 7.66-.46a2.73 2.73 0 0 0 1.92-1.92c.46-1.71.46-4.81.46-4.81s0-3.1-.46-4.81ZM10 15.5v-7l6 3.5-6 3.5Z"
+                  />
+                </svg>
+              </span>
+              <span className="contactText" aria-hidden="true">
+                <span className="contactLabel">YouTube</span>
+                <span className="contactValue">@AsociatiaBima</span>
               </span>
               <span className="srOnly">(se deschide într-o filă nouă)</span>
             </a>
