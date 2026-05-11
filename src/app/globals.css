@@ -486,15 +486,6 @@ body {
   .presentationVideo {
     padding: 64px 0;
   }
-
-  .presentationVideoTitle {
-    text-align: center;
-    font-size: 32px;
-  }
-
-  .presentationVideoLead {
-    text-align: center;
-  }
 }
 
 /* =====================================
